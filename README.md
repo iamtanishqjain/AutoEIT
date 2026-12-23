@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Whisper](https://img.shields.io/badge/ASR-Whisper_Large-informational?logo=openai)
 ![Rubric Tests](https://img.shields.io/badge/Rubric_Validation-12%2F12_Passed-brightgreen)
-![Transcription](https://img.shields.io/badge/Transcription-30%2F30_Matched-brightgreen)
+![Transcription](https://img.shields.io/badge/Transcription-118%2F120_Matched-brightgreen)
 ![GSoC](https://img.shields.io/badge/GSoC-2026-orange?logo=google)
 ![CERN](https://img.shields.io/badge/Org-CERN_Human--AI-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
@@ -111,10 +111,10 @@ Implement a reproducible script that applies the Ortega (2000) meaning-based rub
 ### Results
 | Participant | Total (/120) | Mean (/4) |
 |-------------|-------------|-----------|
-| 38001-1A | 87 | 2.90 |
-| 38004-2A | 71 | 2.37 |
-| 38002-2A | 52 | 1.73 |
-| 38006-2A | 50 | 1.67 |
+| 38001-1A | 90 | 3.00 |
+| 38004-2A | 69 | 2.30 |
+| 38002-2A | 41 | 1.37 |
+| 38006-2A | 38 | 1.27 |
 
 Score distributions match the expected pattern from the literature — shorter sentences score higher, longer complex sentences score lower.
 

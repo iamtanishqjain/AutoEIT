@@ -48,7 +48,7 @@ AutoEIT/
 │
 ├── results/
 │   ├── AutoEIT_Sample_Audio_for_Transcribing_COMPLETED.xlsx     ← Test 1 output
-│   └── AutoEIT Sample Transcriptions for Scoring.xlsx           ← Test 2 input/sample
+│   └── AutoEIT_Sample_Transcriptions_for_Scoring_COMPLETED.xlsx ← Test 2 output
 │
 ├── demo-videos/
 │   ├── REC-20260307233106.mp4   ← Task 1 demo
@@ -135,7 +135,7 @@ Both notebooks run on Google Colab with a free T4 GPU.
 ### Test II
 1. Open `notebooks/AutoEIT_Test2_Scoring_COLAB.ipynb` in Google Colab
 2. No GPU needed — runs in ~2 minutes
-3. Upload `AutoEIT_Sample_Transcriptions_for_Scoring.xlsx` from `results/` when prompted
+3. Upload the transcriptions workbook when prompted (`results/AutoEIT_Sample_Transcriptions_for_Scoring_COMPLETED.xlsx` works; its scores are overwritten)
 4. Download the completed Excel file with scores
 
 ---

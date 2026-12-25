@@ -2,6 +2,3 @@
 openpyxl
 pandas
 matplotlib
-ffmpeg-python
-sentence-transformers
-groq
